@@ -72,7 +72,7 @@ F10-> God Mode
 F11-> Enable/Disable FPS cap to 30
 
 ## Find the last release here:
-https://github.com/jorgegh2/Plataformer-Videogame/releases/tag/1.8
+https://github.com/jorgegh2/Plataformer-Videogame/releases/tag/1.9
 
 ## Find this project solution in:
 https://github.com/jorgegh2/Plataformer-Videogame

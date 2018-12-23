@@ -50,11 +50,9 @@ We have been distributing the work but between the two we have been doing it.
 
 S: Slide
 
-D: Attack
-
-A: Charged Attack
-
 Space: Jump
+
+ESC: Game Pause and ingame menu
 
 
 ### Debug Keys:

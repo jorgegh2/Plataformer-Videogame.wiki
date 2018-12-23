@@ -4,7 +4,7 @@
 
 ![Music Arrow](https://github.com/jorgegh2/Plataformer-Videogame/blob/master/Images%20WebSite/header.jpg)
 
-Music Arrow is a runner platformer game in which a fallen star must find its way back into the sky. This project is an assignment of university subject.
+Music Arrow is a runner platformer game in which a archer must find its way back into her world. This project is an assignment of university subject.
 
 ## Team Members:
 
